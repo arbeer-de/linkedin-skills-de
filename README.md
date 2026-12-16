@@ -1,63 +1,110 @@
-# humanizer-de
+# linkedin-skills-de
 
-Entfernt KI-Spuren aus deutschen Texten und prüft den Entwurf mit fünf lokalen
-Tests. Läuft als Claude-Skill oder als zwei einfache Python-Skripte, ohne
-Abhängigkeiten, ohne Netzwerk, ohne API-Schlüssel.
+Elf Claude-Skills für LinkedIn auf Deutsch. Kostenlos, MIT-Lizenz, ohne
+Anmeldung, ohne API-Schlüssel, ohne Kommentar-Stichwort und ohne DM.
 
-Deutsche Fassung von `li-human` aus
+Deutsche Fassung von
 [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill).
-Das Original ist auf englische Texte ausgelegt: englische Floskelliste, gerade
-Anführungszeichen statt typografischer. Diese Fassung arbeitet mit deutscher
-Typografie und einer deutschen Liste.
+Das Original ist für englische Texte gebaut. Hier ist alles eingedeutscht:
+Anleitungen, Einstiegsformeln, Profilbewertung, Du-Anrede, deutsche
+Typografie. Und der Humanizer arbeitet mit einer deutschen Floskelliste.
 
-## Was es macht
+**Nichts wird gepostet.** Die Skills schreiben, Du postest. Es gibt keine
+offizielle Schnittstelle, über die man ohne zugelassene Partner-App auf einem
+persönlichen Profil posten könnte, und automatisiertes Posten verstößt gegen
+die Nutzervereinbarung von LinkedIn.
 
-**Automatisch geändert**
+## Die elf
 
-- Unsichtbare Zeichen (Nullbreiten-Zeichen, bedingte Trennstriche, BOM,
-  Tag-Zeichen) werden gelöscht, Sonder-Leerzeichen werden normale Leerzeichen.
-- Geviertstrich und Gedankenstrich im Satz werden Komma, Bis-Strich zwischen
-  Zahlen wird Bindestrich (9-17 Uhr).
-- Deutsche Anführungszeichen „…“ und ‚…‘ bleiben, englische “…” werden zu „…“.
-- Einige sichere Wörter werden getauscht (darüber hinaus -> außerdem,
-  nahtlose -> reibungslose), Bühnensätze wie „Lass das mal sacken.“ gestrichen.
+| Skill | was er macht |
+| --- | --- |
+| `li-post-de` | Eine Idee wird ein Post. Drei Einstiege aus [21 Formeln](skills/li-post-de/einstiege.json), ein Entwurf, bereinigt, bevor Du ihn siehst. |
+| `li-comment-de` | Kommentare unter fremden Posts. Neun Arten, gewählt nach dem, was der Post ist. Nie „Toller Beitrag!“. |
+| `li-reply-de` | Antworten unter Deinen Posts. Sortiert in Anfrage, Inhalt, Kollege, Zuspruch, Rauschen. |
+| `li-profile-de` | Bewertet Dein Profil mit bis zu 100 Punkten nach [zwölf Kriterien](skills/li-profile-de/bewertung.json) und schreibt neu, was Punkte kostet. |
+| `li-plan-de` | Die Woche: was, wann, und mit wem Du Dich austauschst. |
+| `li-carousel-de` | Dokument-Posts: Folientexte, Titelfolie, PDF. |
+| `li-repurpose-de` | Aus einem Video, Podcast, Artikel oder Transkript wird eine Woche Posts, die jeder für sich stehen. |
+| `li-dm-de` | Notiz zur Kontaktanfrage, erste Nachricht, zwei Nachfass-Nachrichten. |
+| `li-inbox-de` | Sortiert das Postfach in Anfragen, Recruiter, Kollegen, Bitten, Spam. |
+| `li-audit-de` | Wertet aus, was Du schon gepostet hast, nach Interaktionsrate statt Impressionen. |
+| `humanizer-de` | Entfernt KI-Spuren aus deutschen Texten und prüft Entwürfe mit fünf lokalen Tests. Alle anderen Skills schicken ihre Entwürfe hierher. |
 
-**Nur gemeldet**, weil ein mechanischer Tausch im Deutschen Wortstellung und
-Kasus zerstört: Floskeln wie „In der heutigen schnelllebigen Welt“, „spielt
-eine zentrale Rolle“, „Mehrwert“, und Strukturmuster wie „Nicht nur X, sondern
-Y“, rhetorische Ein-Wort-Fragen, Dreierreihen, Hashtag-Wände,
-„Kommentiere STICHWORT“-Köder.
+## Installieren
 
-## Benutzen
+**In Claude Code**, diesen Satz einfügen:
 
-```bash
-python3 humanize_de.py entwurf.txt -o sauber.txt --bericht   # bereinigen, Änderungen zeigen
-python3 detect_de.py entwurf.txt                              # fünf Prüfungen
-python3 detect_de.py entwurf.txt sauber.txt                   # vorher/nachher
+```
+https://github.com/arbeer-de/linkedin-skills-de
+
+Installiere diese Skills und prüfe, ob li-post-de funktioniert.
 ```
 
-Als Claude-Skill: den Ordner als Skill hinzufügen. Die Anleitung für Claude
-steht in [SKILL.md](SKILL.md).
+Oder selbst:
 
-## Die fünf Prüfungen
+```bash
+git clone https://github.com/arbeer-de/linkedin-skills-de.git
+cp -r linkedin-skills-de/skills/* ~/.claude/skills/
+```
 
-| Prüfung | misst |
-| --- | --- |
-| STREUUNG | Schwankung der Satzlängen |
-| KONKRET | Zahlen, Kürzel in Versalien, Monate, Wochentage, Uhr, Euro, Prozent |
-| FLOSKELN | Treffer aus `floskeln.json` pro 100 Wörter |
-| SPUREN | unsichtbare Zeichen, Striche, englische Anführungszeichen, Auslassungszeichen |
-| STIMME | Abtönungspartikeln (mal, halt, doch), Personalpronomen, Strukturmuster |
+Oder als Plugin:
 
-Das sind Faustregeln, die auf dem eigenen Rechner laufen. Sie sind kein
-GPTZero, Originality, Copyleaks, Winston oder Turnitin, rufen deren Dienste
-nicht auf und können deren Urteil nicht vorhersagen.
+```
+/plugin marketplace add arbeer-de/linkedin-skills-de
+/plugin install linkedin-de
+```
 
-## Die Liste
+**Im Claude-Chat:** einzelne Skill-Ordner als ZIP-Datei als Skill hinzufügen.
+Die beiden Python-Skripte von humanizer-de brauchen eine Umgebung, in der
+Claude Code ausführen kann. Ohne sie wendet Claude die Regeln von Hand an.
 
-`floskeln.json` ist eine eigene Zusammenstellung, keine Studie. Sie soll
-bearbeitet werden: Einträge unter `ersetzen` werden getauscht, unter
-`markieren` nur gemeldet, unter `saetze_streichen` als ganzer Satz gelöscht.
+## Zuerst: Deine Stimme
+
+Zehn Minuten für [`vorlagen/stimme.md`](vorlagen/stimme.md). Nach
+`~/.claude/linkedin-de/stimme.md` kopieren und ausfüllen, oder drei eigene
+Posts in Claude einfügen und sagen „Schreib meine stimme.md aus diesen Posts“.
+Jeder Skill liest diese Datei. Ohne sie klingt alles wie bei allen anderen.
+
+Im Claude-Chat ohne festen Ordner: den Inhalt zu Beginn einfügen oder in einem
+Projekt hinterlegen.
+
+## humanizer-de
+
+```bash
+python3 skills/humanizer-de/humanize_de.py entwurf.txt -o sauber.txt --bericht
+python3 skills/humanizer-de/detect_de.py entwurf.txt sauber.txt
+```
+
+**Automatisch geändert:** unsichtbare Zeichen, Geviert- und Gedankenstriche im
+Satz (werden Komma), englische Anführungszeichen (werden „…“), einige sichere
+Floskeln (darüber hinaus wird außerdem, nahtlose wird reibungslose),
+Bühnensätze wie „Lass das mal sacken.“
+
+**Nur gemeldet**, weil ein mechanischer Tausch im Deutschen Wortstellung und
+Kasus zerstört: Floskeln wie „In der heutigen schnelllebigen Welt“ oder
+„spielt eine zentrale Rolle“, Muster wie „Nicht nur X, sondern Y“, rhetorische
+Ein-Wort-Fragen, Dreierreihen, Hashtag-Wände, „Kommentiere STICHWORT“.
+
+**Fünf Prüfungen**, je 0 bis 100: Streuung der Satzlängen, konkrete Angaben,
+Floskeldichte, typografische Spuren, persönliche Stimme. Das sind Faustregeln,
+die auf Deinem Rechner laufen. Sie sind kein GPTZero, Originality, Copyleaks,
+Winston oder Turnitin und können deren Urteil nicht vorhersagen. „Unentdeckbar“
+verspricht hier niemand.
+
+Die Floskelliste [`floskeln.json`](skills/humanizer-de/floskeln.json) ist eine
+eigene Zusammenstellung und zum Bearbeiten da.
+
+## Was ehrlich dazugehört
+
+- **Zahlen über LinkedIn** (Zeichenlimits, Einladungen, Dokumentgrößen) haben
+  den Stand Dezember 2026 und stehen jeweils mit Hinweis in den Skills.
+  LinkedIn ändert so etwas. Vor Gebrauch prüfen.
+- **Faustregeln** wie Posting-Zeiten, „Links in den ersten Kommentar“ oder die
+  Gewichtung der Profilbewertung stammen aus dem Original und sind
+  Erfahrungswerte, keine Angaben von LinkedIn. Sie sind als solche markiert.
+- **Nichts wird erfunden.** Keine Zahlen, Kunden, Ergebnisse oder Zitate unter
+  Deinem Namen. Fehlt etwas, steht `{{Deine Zahl}}` im Entwurf.
+- **Beispiele** in den Skills sind erfunden und zeigen nur das Muster.
 
 ## Lizenz
 

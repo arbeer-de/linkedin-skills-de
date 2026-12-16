@@ -1,0 +1,181 @@
+{
+  "version": "1.0-de",
+  "hinweis": "21 Einstiegsformeln für die erste Zeile eines LinkedIn-Posts, übertragen aus hooks.json von Jake Schincariol (MIT). Die erste Zeile muss allein tragen: LinkedIn kürzt Posts vor 'mehr anzeigen', auf dem Handy früher als am Rechner (grob 140 bzw. 210 Zeichen, je nach Gerät und Zeilenumbruch). Die Beispiele sind erfunden und zeigen nur das Muster. Die Angaben unter 'gut_fuer' sind Handwerksregeln des Originalautors, keine gemessenen Werte.",
+  "regeln": [
+    "Ein Gedanke pro Einstieg. Braucht er zwei Hauptsätze mit Komma, sind es zwei Posts.",
+    "Zeile 2 ist kein zweiter Einstieg, sondern die Einlösung von Zeile 1. Nie für Anlauf verschwenden.",
+    "Keine Frage in Zeile 1, außer sie ist so konkret, dass nur Du sie stellen kannst.",
+    "Zahlen schlagen Adjektive. '4.200 Euro' schlägt 'viel Geld'.",
+    "Wenn der Einstieg mit dem Namen eines anderen Menschen genauso funktioniert, ist es nicht Deiner."
+  ],
+  "einstiege": [
+    {
+      "id": 1,
+      "name": "Gegenthese",
+      "vorlage": "Alle sagen {gängiger Rat}. Nach {konkreter Erfahrung} halte ich das für falsch.",
+      "beispiel": "Alle sagen: jeden Tag posten. Ich habe ein Jahr lang viermal pro Woche gepostet und lag vor allen, die täglich posten.",
+      "gut_fuer": "Eine Haltung zeigen. Löst Widerspruch und damit Kommentare aus.",
+      "falle": "Gegen etwas sein, das niemand glaubt. Die Meinung muss wirklich verbreitet sein."
+    },
+    {
+      "id": 2,
+      "name": "Zahl vorn",
+      "vorlage": "Ich habe {N} {Tage/Wochen} lang {etwas getan}. Das ist wirklich passiert.",
+      "beispiel": "30 Tage, 400 Nachrichten an Fremde. 11 Antworten, 2 Aufträge.",
+      "gut_fuer": "Experimente, Selbstversuche, alles mit zählbarem Ergebnis.",
+      "falle": "Die Zahl verstecken. Sie gehört in Zeile 1, sonst wirkt die Formel nicht."
+    },
+    {
+      "id": 3,
+      "name": "Fehler gestehen",
+      "vorlage": "{Konkrete Kosten}. So viel hat mich {ein Fehler} gekostet.",
+      "beispiel": "18.000 Euro. So viel hat mich ein fehlender Vertrag im März gekostet.",
+      "gut_fuer": "Vertrauen. Posts, in denen man schlecht aussieht, werden weitergegeben.",
+      "falle": "Ein Schein-Fehler wie 'Ich bin zu perfektionistisch'. Das liest sich als Angeberei."
+    },
+    {
+      "id": 4,
+      "name": "Vorher, nachher",
+      "vorlage": "Vor {Zeitraum} war ich {schlechter Zustand}. Heute {guter Zustand}. Der Unterschied war {eine Sache}.",
+      "beispiel": "Vor 18 Monaten habe ich Angebote um zwei Uhr nachts geschrieben. Heute schicke ich sie in sechs Minuten raus. Eine Vorlage hat das gemacht.",
+      "gut_fuer": "Zeigen, dass man den Weg selbst gegangen ist, den der Leser vor sich hat.",
+      "falle": "Drei Hebel auf einmal. Einen nennen, sonst glaubt es niemand."
+    },
+    {
+      "id": 5,
+      "name": "Liste",
+      "vorlage": "{N} Dinge, die mir vor {Meilenstein} jemand hätte sagen sollen.",
+      "beispiel": "7 Dinge, die mir jemand hätte sagen sollen, bevor ich die erste Stelle besetzt habe.",
+      "gut_fuer": "Gespeichert werden. Listen sind Nachschlagestoff.",
+      "falle": "Mehr als 10 Punkte. 15 gute glaubt Dir keiner, und Du hast sie auch nicht."
+    },
+    {
+      "id": 6,
+      "name": "Aus dem Maschinenraum",
+      "vorlage": "Nach {N} Jahren {Tätigkeit}: Das steht in keiner {Stellenanzeige/Schulung/Broschüre}.",
+      "beispiel": "Nach 16 Jahren Pressearbeit: Das steht in keiner Stellenanzeige.",
+      "gut_fuer": "Erfahrungswissen. Funktioniert nur, wenn die Jahre echt sind.",
+      "falle": "Ein Geheimnis versprechen und Allgemeinwissen liefern. Die Kommentare sagen es Dir."
+    },
+    {
+      "id": 7,
+      "name": "Klare Ansage",
+      "vorlage": "Wenn Du noch {überholte Praxis}, hör auf damit.",
+      "beispiel": "Wenn Du Deine Posts noch direkt im LinkedIn-Eingabefeld schreibst, hör auf damit.",
+      "gut_fuer": "Kurze Posts mit einer einzigen Anweisung. Am schnellsten geschrieben.",
+      "falle": "Etwas anprangern, das niemand tut. Oder schlimmer: das eigene Publikum von oben herab."
+    },
+    {
+      "id": 8,
+      "name": "Entscheidungsfrage",
+      "vorlage": "{Konkrete Lage mit echtem Preis}. Was machst Du?",
+      "beispiel": "Dein wichtigster Kunde will 40 Prozent Rabatt und deutet an, sonst zu gehen. Was machst Du?",
+      "gut_fuer": "Kommentare. Auf konkrete Lagen antworten Leute, auf 'Was meint ihr?' nicht.",
+      "falle": "Eine Frage mit offensichtlicher Antwort. Es muss eine echte Weggabelung sein."
+    },
+    {
+      "id": 9,
+      "name": "Mitten in der Szene",
+      "vorlage": "„{Ein Satz wörtliche Rede}“\\n\\n{Wer ihn wann gesagt hat und warum er zählte}.",
+      "beispiel": "„Wir nehmen jemand Günstigeren.“\\n\\nDie Mail kam 40 Minuten nach meinem besten Angebot des Jahres.",
+      "gut_fuer": "Längere Geschichten. Hält Leser am Text.",
+      "falle": "Dialog, den so niemand sagen würde. Den echten Satz nehmen, auch wenn er hässlich ist."
+    },
+    {
+      "id": 10,
+      "name": "Beleg",
+      "vorlage": "{Screenshot oder harte Zahl}. {Ein Satz Zusammenhang}.",
+      "beispiel": "3 Kunden, 11 Tage, kein einziges Telefonat. Das war die Reihenfolge.",
+      "gut_fuer": "Alles, was sich belegen lässt. Mit Bild dazu besonders stark.",
+      "falle": "Beleg ohne Geschichte. Die Zahl öffnet die Tür, die Geschichte ist der Raum."
+    },
+    {
+      "id": 11,
+      "name": "Irrtum aufklären",
+      "vorlage": "{Beliebte Erklärung} ist nicht der Grund, warum {schlechtes Ergebnis}.",
+      "beispiel": "Der Algorithmus ist nicht schuld, dass Deine Posts untergehen.",
+      "gut_fuer": "Umdeuten. In Zeile 3 kommt dann die echte Ursache.",
+      "falle": "Den Irrtum aufklären und den echten Grund nie nennen. Immer nennen."
+    },
+    {
+      "id": 12,
+      "name": "Vergleich",
+      "vorlage": "{Teure Lösung} gegen {günstige Lösung}. {Überraschendes Ergebnis}.",
+      "beispiel": "Eine Agentur für 12.000 Euro gegen ein Werkzeug für 20 Euro und ein Wochenende. Das Wochenende hat gewonnen.",
+      "gut_fuer": "Posts über Werkzeuge und Abläufe. Wird oft geteilt.",
+      "falle": "Unfairer Vergleich. Zugeben, was die teure Lösung wirklich besser kann."
+    },
+    {
+      "id": 13,
+      "name": "Erlaubnis",
+      "vorlage": "Du darfst {etwas, wofür der Leser sich schuldig fühlt}.",
+      "beispiel": "Du darfst Aufträge ablehnen, die gut bezahlt sind und Dich unglücklich machen.",
+      "gut_fuer": "Reichweite über die eigene Nische hinaus.",
+      "falle": "Allgemeine Selbstfürsorge. Es muss zum Arbeitsalltag Deiner Leser passen."
+    },
+    {
+      "id": 14,
+      "name": "Stopper",
+      "vorlage": "{Ein bis drei Wörter, Punkt.}",
+      "beispiel": "Ich wurde gekündigt.",
+      "gut_fuer": "Das Scrollen anhalten. Der Weißraum arbeitet mit.",
+      "falle": "Zu oft. Einmal im Monat. Jeder Post so angefangen wirkt wie ein Tick."
+    },
+    {
+      "id": 15,
+      "name": "Warnung mit Ausweg",
+      "vorlage": "{Gängige Praxis} kostet Dich still und leise {etwas, das dem Leser wichtig ist}.",
+      "beispiel": "Dein 'kurzer Abstimmungstermin' kostet Dich sechs Stunden pro Woche.",
+      "gut_fuer": "Leser, die das Problem spüren, aber Ursache und Kosten noch nicht verbunden haben.",
+      "falle": "Angst ohne Ausweg. Die Lösung gehört in denselben Post, sonst hast Du nur verunsichert."
+    },
+    {
+      "id": 16,
+      "name": "Gut und sehr gut",
+      "vorlage": "Gute {Rolle} {tun X}. Sehr gute {Rolle} {tun Y}.",
+      "beispiel": "Gute Verkäufer beantworten die Frage. Sehr gute fragen, warum sie gestellt wurde.",
+      "gut_fuer": "Zitierbare Einzeiler.",
+      "falle": "Ein Unterschied, der nur 'streng Dich mehr an' heißt. Y muss etwas anderes sein, nicht mehr vom Gleichen."
+    },
+    {
+      "id": 17,
+      "name": "Zeitanker",
+      "vorlage": "{Aufgabe} hat mich früher {lange Zeit} gekostet. Heute {kurze Zeit}.",
+      "beispiel": "Eine Woche Posts zu schreiben hat mich früher fünf Stunden gekostet. Heute 20 Minuten.",
+      "gut_fuer": "Werkzeuge, Abläufe, Automatisierung. Die stärkste Form für eine Anleitung.",
+      "falle": "Ein unglaubwürdiges Verhältnis. Fünf Stunden zu 20 Minuten trägt, fünf Stunden zu acht Sekunden nicht."
+    },
+    {
+      "id": 18,
+      "name": "Eigene Regel",
+      "vorlage": "Ich {mache eine verbreitete Praxis} nicht. Nie. Und zwar deshalb.",
+      "beispiel": "Ich mache keine Erstgespräche. Nie.",
+      "gut_fuer": "Positionierung. Zieht die Richtigen an, indem es die Falschen abschreckt.",
+      "falle": "Eine Regel, die Du ständig brichst. Irgendwer in den Kommentaren weiß das."
+    },
+    {
+      "id": 19,
+      "name": "Neugierlücke",
+      "vorlage": "{Das beste/schlechteste} {X}, das ich je {getan} habe, {brach die offensichtliche Regel}.",
+      "beispiel": "Die beste Einstellung, die ich je gemacht habe, ist im Vorstellungsgespräch durchgefallen.",
+      "gut_fuer": "Einstiege, die zum Tippen auf 'mehr anzeigen' bringen.",
+      "falle": "Eine Lücke, die nie geschlossen wird. Spätestens in Zeile 4 einlösen, sonst ist es Klickköder."
+    },
+    {
+      "id": 20,
+      "name": "Losgelassen",
+      "vorlage": "Ich habe {Wertvolles} {gekündigt/abgesagt/gelöscht}. {Ergebnis}.",
+      "beispiel": "Im Januar habe ich meinem bestzahlenden Kunden gekündigt. Der Umsatz ist um 30 Prozent gestiegen.",
+      "gut_fuer": "Posts über Werte, mit einem greifbaren Ergebnis.",
+      "falle": "Loslassen ohne Preis. Sagen, was es wirklich gekostet hat, sonst wirkt es wie Theater."
+    },
+    {
+      "id": 21,
+      "name": "Direkt geschenkt",
+      "vorlage": "Das ist {genau das Material}, mit dem ich {konkretes Ergebnis} erreicht habe. Nimm es.",
+      "beispiel": "Das ist die Vier-Zeilen-Mail, mit der ich drei eingeschlafene Anfragen wieder geöffnet habe. Nimm sie.",
+      "gut_fuer": "Vorlagen, Checklisten, Werkzeuge verschenken.",
+      "falle": "Leute für etwas kommentieren lassen, das Du einfach in den Post schreiben könntest. Das Material gehört in den Post oder in den ersten Kommentar, ohne Stichwort und ohne DM."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "linkedin-skills-de",
+  "description": "Deutsche LinkedIn-Skills für Claude",
+  "owner": {
+    "name": "Andreas Beer",
+    "url": "https://github.com/arbeer-de"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-de",
+      "description": "Elf Claude-Skills für LinkedIn auf Deutsch, mit humanizer-de, der KI-Spuren aus deutschen Texten entfernt und Entwürfe mit fünf lokalen Tests prüft.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/arbeer-de/linkedin-skills-de"
+    }
+  ]
+}

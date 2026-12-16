@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-de",
+  "description": "Elf Claude-Skills für LinkedIn auf Deutsch: Posts nach 21 Einstiegsformeln, Kommentare, Antworten, Profilbewertung, Wochenplan, Kontaktanfragen, Postfach, Karussells, Weiterverwertung, Auswertung und humanizer-de, der KI-Spuren aus deutschen Texten entfernt und Entwürfe prüft.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Andreas Beer",
+    "url": "https://github.com/arbeer-de"
+  },
+  "homepage": "https://github.com/arbeer-de/linkedin-skills-de",
+  "repository": "https://github.com/arbeer-de/linkedin-skills-de",
+  "license": "MIT",
+  "keywords": ["linkedin", "deutsch", "german", "schreiben", "humanizer", "social-media"]
+}

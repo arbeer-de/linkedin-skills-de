@@ -7,7 +7,9 @@ description: Entfernt KI-Spuren aus deutschen Texten (unsichtbare Zeichen, Gedan
 
 Deutsche Fassung von `li-human` aus Jake Schincariols
 [linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill)
-(MIT-Lizenz, siehe LICENSE). Zwei Skripte, die wirklich laufen. Benutzen,
+(MIT-Lizenz, siehe LICENSE im Repository linkedin-skills-de). Zwei Skripte,
+die wirklich laufen. Die anderen Skills im Paket schicken ihre Entwürfe
+hierher. Benutzen,
 nicht nach Augenmaß urteilen.
 
 ```bash

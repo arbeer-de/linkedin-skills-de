@@ -1,0 +1,79 @@
+{
+  "version": "1.0-de",
+  "gesamt": 100,
+  "hinweis": "Zwölf Punkte, übertragen aus rubric.json von Jake Schincariol (MIT). Ehrlich bewerten, ein großzügiger Wert hilft niemandem. Die Gewichtung ist eine Handwerksregel des Originalautors, keine Messung von LinkedIn. Zeichenlimits Stand Dezember 2026, vor Gebrauch prüfen.",
+  "punkte": [
+    {
+      "id": "slogan",
+      "name": "Profil-Slogan (Überschrift unter dem Namen)",
+      "punkte": 12,
+      "volle_punktzahl": "Sagt, wem Du hilfst und was sich für sie ändert, enthält einen Beleg und ist nicht bloß die Berufsbezeichnung. Nutzt den Platz (bis 220 Zeichen), nicht nur 60."
+    },
+    {
+      "id": "info_anfang",
+      "name": "Info-Bereich, erste zwei Zeilen",
+      "punkte": 10,
+      "volle_punktzahl": "Die ersten zwei Zeilen, alles vor 'mehr anzeigen', benennen das Problem des Lesers. Kein 'mit Leidenschaft', keine Biografie in der dritten Person, nicht mit dem eigenen Namen anfangen."
+    },
+    {
+      "id": "info_rest",
+      "name": "Info-Bereich, Rest",
+      "punkte": 10,
+      "volle_punktzahl": "An einen Menschen geschrieben, in der zweiten Person: sein Problem, was Du tust, eine Zahl als Beleg, was er als Nächstes tun kann. Unter 1.400 Zeichen, obwohl 2.600 erlaubt sind."
+    },
+    {
+      "id": "highlights",
+      "name": "Im Fokus (Featured)",
+      "punkte": 8,
+      "volle_punktzahl": "Drei Einträge: der beste Post, ein Beleg (Arbeit, Fallbeispiel, Artikel) und der Weg, Dich zu erreichen. Nichts leer, nichts veraltet."
+    },
+    {
+      "id": "titelbild",
+      "name": "Titelbild (Banner)",
+      "punkte": 6,
+      "volle_punktzahl": "Eine Zeile Positionierung und ein Weg zum Kontakt. Nicht der Standard-Farbverlauf, kein Stock-Foto einer Skyline."
+    },
+    {
+      "id": "foto",
+      "name": "Profilfoto",
+      "punkte": 6,
+      "volle_punktzahl": "Gesicht füllt grob 60 Prozent des Bildes, Augen sichtbar, nicht älter als zwei Jahre, ruhiger Hintergrund."
+    },
+    {
+      "id": "aktuelle_rolle",
+      "name": "Aktuelle Position",
+      "punkte": 10,
+      "volle_punktzahl": "Eine Zeile Verantwortungsbereich, dann zwei bis drei Ergebnisse mit Zahlen. Aufgaben sind keine Ergebnisse."
+    },
+    {
+      "id": "berufserfahrung",
+      "name": "Berufserfahrung insgesamt",
+      "punkte": 8,
+      "volle_punktzahl": "Die letzten zwei Stationen ausführlich, alles älter als zehn Jahre auf je eine Zeile gekürzt."
+    },
+    {
+      "id": "kenntnisse",
+      "name": "Kenntnisse (Skills)",
+      "punkte": 6,
+      "volle_punktzahl": "Die ersten drei sind die, für die Du angefragt werden willst, und sind bestätigt. Der Rest ist Rauschen."
+    },
+    {
+      "id": "empfehlungen",
+      "name": "Empfehlungen",
+      "punkte": 8,
+      "volle_punktzahl": "Mindestens drei aus den letzten zwei Jahren, jede nennt ein konkretes Ergebnis statt Charaktereigenschaften."
+    },
+    {
+      "id": "aktivitaet",
+      "name": "Aktivität",
+      "punkte": 10,
+      "volle_punktzahl": "In den letzten sieben Tagen gepostet oder kommentiert. Ein leerer Aktivitätsbereich wirkt wie ein verlassenes Profil."
+    },
+    {
+      "id": "kontakt",
+      "name": "Kontaktinfo",
+      "punkte": 6,
+      "volle_punktzahl": "Eigene Profil-URL, funktionierende E-Mail oder Terminlink in den Kontaktinfos, gleicher Name wie auf anderen Plattformen."
+    }
+  ]
+}
