@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "hinweis": "Liste für humanize_de.py und detect_de.py. Deutsche Fassung, abgeleitet von slop.json aus Jake Schincariols li-human (MIT). 'ersetzen' wird automatisch getauscht, 'saetze_streichen' wird als ganzer Satz gelöscht, 'markieren' wird nur gemeldet, weil ein Tausch im Deutschen oft Satzbau, Kasus oder Wortstellung zerstört. Die Liste ist eine eigene Zusammenstellung, keine Studie. Frei bearbeiten.",
+  "unsichtbar": [
+    {
+      "cp": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+2060",
+      "name": "WORD JOINER",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE / BOM",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+00AD",
+      "name": "SOFT HYPHEN (bedingter Trennstrich)",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+180E",
+      "name": "MONGOLIAN VOWEL SEPARATOR",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+061C",
+      "name": "ARABIC LETTER MARK",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+E0000-U+E007F",
+      "name": "TAG CHARACTERS",
+      "aktion": "loeschen"
+    },
+    {
+      "cp": "U+00A0",
+      "name": "NO-BREAK SPACE (geschütztes Leerzeichen)",
+      "aktion": "leerzeichen"
+    },
+    {
+      "cp": "U+202F",
+      "name": "NARROW NO-BREAK SPACE",
+      "aktion": "leerzeichen"
+    },
+    {
+      "cp": "U+2009",
+      "name": "THIN SPACE",
+      "aktion": "leerzeichen"
+    },
+    {
+      "cp": "U+2007",
+      "name": "FIGURE SPACE",
+      "aktion": "leerzeichen"
+    },
+    {
+      "cp": "U+2003",
+      "name": "EM SPACE",
+      "aktion": "leerzeichen"
+    },
+    {
+      "cp": "U+2002",
+      "name": "EN SPACE",
+      "aktion": "leerzeichen"
+    }
+  ],
+  "ersetzen": [
+    {
+      "finde": "nahtlos",
+      "ersatz": "reibungslos",
+      "stamm": true,
+      "familie": "Adjektive"
+    },
+    {
+      "finde": "essenziell",
+      "ersatz": "wichtig",
+      "stamm": true,
+      "familie": "Adjektive"
+    },
+    {
+      "finde": "essentiell",
+      "ersatz": "wichtig",
+      "stamm": true,
+      "familie": "Adjektive"
+    },
+    {
+      "finde": "darüber hinaus",
+      "ersatz": "außerdem",
+      "familie": "Bindewörter"
+    },
+    {
+      "finde": "des Weiteren",
+      "ersatz": "außerdem",
+      "familie": "Bindewörter"
+    },
+    {
+      "finde": "ferner",
+      "ersatz": "außerdem",
+      "familie": "Bindewörter"
+    },
+    {
+      "finde": "letztendlich",
+      "ersatz": "letztlich",
+      "familie": "Füllwörter"
+    },
+    {
+      "finde": "zweifelsohne",
+      "ersatz": "sicher",
+      "familie": "Füllwörter"
+    },
+    {
+      "finde": "unterstreicht",
+      "ersatz": "zeigt",
+      "familie": "Verben"
+    },
+    {
+      "finde": "unterstreichen",
+      "ersatz": "zeigen",
+      "familie": "Verben"
+    },
+    {
+      "finde": "unterstrich",
+      "ersatz": "zeigte",
+      "familie": "Verben"
+    },
+    {
+      "finde": "Deep Dive",
+      "ersatz": "genauer Blick",
+      "familie": "Anglizismen"
+    },
+    {
+      "finde": "Game Changer",
+      "ersatz": "Wendepunkt",
+      "familie": "Anglizismen"
+    },
+    {
+      "finde": "Game-Changer",
+      "ersatz": "Wendepunkt",
+      "familie": "Anglizismen"
+    },
+    {
+      "finde": "Gamechanger",
+      "ersatz": "Wendepunkt",
+      "familie": "Anglizismen"
+    }
+  ],
+  "saetze_streichen": [
+    {
+      "muster": "lass(?:t)? das (?:mal |kurz )?sacken",
+      "familie": "Bühnensätze"
+    },
+    {
+      "muster": "lies das (?:noch ?mal|nochmal)",
+      "familie": "Bühnensätze"
+    },
+    {
+      "muster": "tauchen wir (?:gemeinsam )?ein",
+      "familie": "Bühnensätze"
+    },
+    {
+      "muster": "lass(?:t)? uns (?:gemeinsam )?eintauchen",
+      "familie": "Bühnensätze"
+    },
+    {
+      "muster": "schnall dich an",
+      "familie": "Bühnensätze"
+    }
+  ],
+  "markieren": [
+    {
+      "muster": "in der heutigen (?:schnelllebigen|digitalen|modernen|vernetzten) (?:Welt|Zeit|Gesellschaft|Arbeitswelt)",
+      "hinweis": "Einstieg streichen und mit der Sache anfangen. Danach steht das Verb vorn, also Satz neu bauen.",
+      "familie": "Einstiege"
+    },
+    {
+      "muster": "in einer Welt, in der",
+      "hinweis": "Mit dem Konkreten anfangen statt mit der Welt.",
+      "familie": "Einstiege"
+    },
+    {
+      "muster": "in Zeiten (?:von|des|der) (?:KI|Digitalisierung|Wandel|Krisen)",
+      "hinweis": "Einstieg prüfen, meist verzichtbar.",
+      "familie": "Einstiege"
+    },
+    {
+      "muster": "es ist (?:wichtig|entscheidend|wesentlich|unerlässlich) zu (?:beachten|betonen|verstehen|erwähnen), dass",
+      "hinweis": "Ankündigung streichen, die Aussage direkt bringen.",
+      "familie": "Ankündigungen"
+    },
+    {
+      "muster": "(?:zusammenfassend|abschließend) (?:lässt sich|kann man) sagen",
+      "hinweis": "Ein Post braucht keinen Schlussabsatz.",
+      "familie": "Ankündigungen"
+    },
+    {
+      "muster": "und genau (?:hier|da|das) (?:setzt|kommt|ist)",
+      "hinweis": "Inszenierte Überleitung. Einfach sagen, was kommt.",
+      "familie": "Überleitungen"
+    },
+    {
+      "muster": "eine (?:entscheidende|zentrale|wichtige|wesentliche|maßgebliche|tragende) Rolle|(?:Schlüssel|Vorreiter)rolle",
+      "hinweis": "Rollen-Floskel. Sagen, was es konkret bewirkt.",
+      "familie": "Leerformeln"
+    },
+    {
+      "muster": "(?:ein|das) (?:Zeugnis|Paradebeispiel) für",
+      "hinweis": "Floskel. Den Beleg selbst nennen.",
+      "familie": "Leerformeln"
+    },
+    {
+      "muster": "(?:den |der )?Schlüssel zum Erfolg",
+      "hinweis": "Floskel. Was genau hilft?",
+      "familie": "Leerformeln"
+    },
+    {
+      "muster": "(?:sein|ihr|das|dein|unser) (?:volles )?Potenzial (?:entfalten|freisetzen|ausschöpfen|heben)",
+      "hinweis": "Floskel. Was wird konkret besser?",
+      "familie": "Leerformeln"
+    },
+    {
+      "muster": "auf das nächste Level|aufs nächste Level|auf ein neues Level",
+      "hinweis": "Anglizismus-Floskel. Sagen, was sich ändert.",
+      "familie": "Leerformeln"
+    },
+    {
+      "muster": "(?:spannende|aufregende|gemeinsame|unglaubliche)n? Reise",
+      "hinweis": "Reise-Metapher. Meist geht es um ein Projekt.",
+      "familie": "Bildsprache"
+    },
+    {
+      "muster": "\\w*landschaft",
+      "hinweis": "Nur prüfen, wenn bildlich gemeint (KI-Landschaft, Medienlandschaft).",
+      "familie": "Bildsprache"
+    },
+    {
+      "muster": "navigier(?:en|t|e|st)",
+      "hinweis": "Navigieren als Bild für 'umgehen mit' ist ein KI-Liebling.",
+      "familie": "Bildsprache"
+    },
+    {
+      "muster": "Herzstück",
+      "hinweis": "Bildsprache. Was ist es genau?",
+      "familie": "Bildsprache"
+    },
+    {
+      "muster": "Meilenstein",
+      "hinweis": "Abgenutzt. Was wurde erreicht?",
+      "familie": "Bildsprache"
+    },
+    {
+      "muster": "entscheidend(?:e|en|er|es|em)?",
+      "hinweis": "KI-Lieblingswort. Oft reicht 'wichtig' oder gar nichts. Nicht automatisch ersetzt, weil 'entscheidend beitragen' sonst schief wird.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "maßgeblich(?:e|en|er|es|em)?",
+      "hinweis": "Oft verzichtbar.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "unerlässlich(?:e|en|er|es|em)?",
+      "hinweis": "Oft verzichtbar oder 'nötig'.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "ganzheitlich(?:e|en|er|es|em)?",
+      "hinweis": "Sagen, was alles dazugehört.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "innovativ(?:e|en|er|es|em)?",
+      "hinweis": "Sagen, was neu ist.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "vielfältig(?:e|en|er|es|em)?|facettenreich(?:e|en|er|es|em)?|vielschichtig(?:e|en|er|es|em)?",
+      "hinweis": "Lieber zwei Beispiele nennen.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "tiefgreifend(?:e|en|er|es|em)?",
+      "hinweis": "Was genau ändert sich?",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "(?:zukunftsweisend|bahnbrechend|wegweisend|revolutionär|transformativ)(?:e|en|er|es|em)?",
+      "hinweis": "Superlativ ohne Beleg.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "maßgeschneidert(?:e|en|er|es|em)?",
+      "hinweis": "Werbesprech. Was ist angepasst?",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "proaktiv(?:e|en|er|es|em)?",
+      "hinweis": "Meist reicht 'früh' oder 'selbst'.",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "robust(?:e|en|er|es|em)?",
+      "hinweis": "Übersetzungsdeutsch aus 'robust'. Was hält es aus?",
+      "familie": "Adjektive"
+    },
+    {
+      "muster": "revolutionier(?:en|t|te|ten)",
+      "hinweis": "Superlativ ohne Beleg.",
+      "familie": "Verben"
+    },
+    {
+      "muster": "fungier(?:en|t|te|ten) als",
+      "hinweis": "Meist reicht 'ist'.",
+      "familie": "Verben"
+    },
+    {
+      "muster": "Synergie(?:n|effekte)?",
+      "hinweis": "Beraterwort. Wer hilft wem wobei?",
+      "familie": "Substantive"
+    },
+    {
+      "muster": "Mehrwert",
+      "hinweis": "Sagen, worin der Nutzen besteht.",
+      "familie": "Substantive"
+    },
+    {
+      "muster": "Paradigmenwechsel",
+      "hinweis": "Fast immer zu groß.",
+      "familie": "Substantive"
+    },
+    {
+      "muster": "Mindset",
+      "hinweis": "Anglizismus. Haltung, Einstellung?",
+      "familie": "Anglizismen"
+    },
+    {
+      "muster": "im Hinblick auf",
+      "hinweis": "Behördendeutsch. 'bei', 'für', 'zu' (Kasus prüfen).",
+      "familie": "Nominalstil"
+    },
+    {
+      "muster": "im Rahmen (?:von|des|der|eines|einer)",
+      "hinweis": "Nominalstil. Oft reicht 'bei' oder 'in'.",
+      "familie": "Nominalstil"
+    },
+    {
+      "muster": "ich freue mich(?: sehr| riesig)?,? (?:euch|Ihnen|bekannt|mitteilen|verkünden)",
+      "hinweis": "LinkedIn-Eröffnung. Mit der Nachricht anfangen.",
+      "familie": "Eröffnungen"
+    },
+    {
+      "muster": "wir freuen uns(?: sehr)?,? (?:euch |Ihnen )?(?:mitteilen|bekanntgeben|bekannt zu geben|verkünden)",
+      "hinweis": "Pressefloskel. Mit der Nachricht anfangen.",
+      "familie": "Eröffnungen"
+    },
+    {
+      "muster": "(?:voller|mit großem) Stolz|stolz (?:verkünden|bekanntgeben|mitteilen)",
+      "hinweis": "Eröffnungsfloskel.",
+      "familie": "Eröffnungen"
+    }
+  ],
+  "strukturen": [
+    {
+      "id": "nicht-nur",
+      "regex": "(?i)\\bnicht nur\\b[^.!?\\n]{2,80}\\bsondern\\b",
+      "name": "\"Nicht nur X, sondern auch Y\"",
+      "fix": "Zwei Sätze, oder die schwächere Hälfte streichen."
+    },
+    {
+      "id": "es-geht-nicht",
+      "regex": "(?i)\\bes geht nicht (?:nur |bloß |einfach )?um\\b[^.!?\\n]{2,60}[,.]\\s*(?:es geht um|sondern um)\\b",
+      "name": "\"Es geht nicht um X, es geht um Y\"",
+      "fix": "Mit Y anfangen. Die Umkehrung ist das Muster."
+    },
+    {
+      "id": "ist-nicht-einfach",
+      "regex": "(?i)\\b(?:das|es|dies) ist nicht (?:nur |bloß |einfach )?(?:ein|eine)\\b[^.!?\\n]{2,60}[.,]\\s*(?:es|das) ist\\b",
+      "name": "\"Das ist nicht einfach ein X. Es ist Y.\"",
+      "fix": "Sagen, was es ist. Die Absage vorweg streichen."
+    },
+    {
+      "id": "frage-zeile",
+      "regex": "(?im)^[ \\t]*(?:(?:das|die|der|und|mein|unser|dein)[ \\t]+)?\\w+\\?[ \\t]*$",
+      "name": "Rhetorische Ein-Wort-Frage als eigene Zeile",
+      "fix": "Antwort direkt in den Satz, ohne inszenierte Enthüllung."
+    },
+    {
+      "id": "enthuellung",
+      "regex": "(?i)\\b(?:die wahrheit ist|hier ist der (?:clou|punkt|haken|trick)|das geheimnis(?: dahinter)?|der springende punkt|und das beste|das ergebnis)\\s*[:?]",
+      "name": "Inszenierte Enthüllung mit Doppelpunkt",
+      "fix": "Die Sache sagen, ohne Trommelwirbel."
+    },
+    {
+      "id": "gelernt",
+      "regex": "(?i)\\b(?:das|hier ist,? was) (?:ich|wir) (?:gelernt|mitgenommen) (?:habe|haben)\\b",
+      "name": "\"Das habe ich gelernt\"-Ankündigung",
+      "fix": "Die Lehre nennen, ohne Ankündigung."
+    },
+    {
+      "id": "dreier",
+      "regex": "\\b\\w+, \\w+ und \\w+[.!]",
+      "name": "Dreierreihe",
+      "fix": "Zwei oder vier. Drei ist der Standardtakt der Modelle."
+    },
+    {
+      "id": "emoji",
+      "regex": "[\\U0001F680\\U0001F525\\U0001F4A1\\u2728\\U0001F3AF\\U0001F447\\U0001F449\\u2705]",
+      "name": "Rakete, Feuer, Glühbirne, Funkeln, Zielscheibe, Zeigefinger, Haken",
+      "fix": "Höchstens ein Emoji, und nicht diese."
+    },
+    {
+      "id": "hashtag-wand",
+      "regex": "(?:#\\w+[ \\t]*){5,}",
+      "name": "Hashtag-Wand (5+)",
+      "fix": "Drei Hashtags reichen."
+    },
+    {
+      "id": "ki-selbstbezug",
+      "regex": "(?i)\\bals (?:KI|künstliche Intelligenz|Sprachmodell)\\b",
+      "name": "Selbstbezug eines Modells",
+      "fix": "Satz streichen."
+    },
+    {
+      "id": "aufsatzschluss",
+      "regex": "(?im)^\\s*(?:zusammenfassend|abschließend|alles in allem|kurzum)\\b",
+      "name": "Aufsatz-Schluss",
+      "fix": "Ein Post braucht keinen Schlussabsatz."
+    },
+    {
+      "id": "koeder-frage",
+      "regex": "(?i)\\b(?:was (?:denkt|meint|sagt) ihr|wie seht ihr das|wer kennt das|seht ihr das (?:auch )?so|stimmt ihr zu|eure meinung|was meinen sie|wie sehen sie das|wer noch)\\b[^\\n]{0,30}\\?",
+      "name": "Reflexhafte Mitmach-Frage",
+      "fix": "Eine Frage stellen, die nur Du stellen kannst, zu genau dem Punkt darüber."
+    },
+    {
+      "id": "kommentier-koeder",
+      "regex": "\\b[Kk]ommentier(?:e|t|en Sie)\\b[^.\\n]{0,30}[A-ZÄÖÜ]{3,}",
+      "name": "\"Kommentiere STICHWORT\"-Köder",
+      "fix": "Den Link direkt geben."
+    }
+  ]
+}
